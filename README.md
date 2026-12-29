@@ -4,6 +4,8 @@
 
 Six foundry rooms. One metal core. Only four gravity directions. The player has to collect three crystals in each room, use moving crucible crates and latching weight plates to open gates, avoid slag, and deliver the core to the cooling well.
 
+**Live playable demo:** <https://laisy25.github.io/gravity-foundry-phaser/> (GitHub Pages, static, no login). Local run instructions are below.
+
 ![第一关初始画面](evidence/01-level1-start.png)
 
 ![六关完成结算](evidence/02-all-levels-complete.png)
