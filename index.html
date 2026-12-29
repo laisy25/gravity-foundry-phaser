@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="重力铸坊：一款用四向重力解谜的 Phaser 物理解谜游戏。">
+  <title>重力铸坊 · GRAVITY FOUNDRY</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div>
+          <p class="eyebrow">B2 / PHASER / PHYSICS PUZZLE / HARD</p>
+          <h1>重力铸坊 <span class="title-en">GRAVITY FOUNDRY</span></h1>
+        </div>
+      </div>
+      <div class="build-stamp">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>固定步长 120 Hz</span>
+        <span class="sep">/</span>
+        <span>离线可复现</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="stage-card" aria-labelledby="game-heading">
+        <h2 id="game-heading" class="sr-only">重力铸坊游戏画面</h2>
+        <div id="game" class="game-frame" aria-label="重力铸坊游戏画面，使用方向键改变重力"></div>
+        <div class="stage-foot">
+          <span><b>方向键 / WASD</b> 改变重力</span>
+          <span><b>R</b> 重开</span>
+          <span><b>P</b> 暂停</span>
+          <span><b>Enter</b> 下一关</span>
+          <span class="stage-note">核心须收齐 3 枚晶体才能进入冷却井</span>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="关卡与操作">
+        <section class="panel-block">
+          <div class="panel-heading">
+            <h2>关卡</h2>
+            <span id="progress-text" class="micro">0 / 6 浇铸完成</span>
+          </div>
+          <ol id="level-list" class="level-list"></ol>
+        </section>
+
+        <section class="panel-block">
+          <div class="panel-heading">
+            <h2>重力控制</h2>
+            <span class="micro">同一方向不重复计数</span>
+          </div>
+          <div class="control-pad" role="group" aria-label="重力方向">
+            <button type="button" class="pad-btn up" data-dir="up" aria-label="重力向上">↑<small>上</small></button>
+            <button type="button" class="pad-btn left" data-dir="left" aria-label="重力向左">←<small>左</small></button>
+            <button type="button" class="pad-btn right" data-dir="right" aria-label="重力向右">→<small>右</small></button>
+            <button type="button" class="pad-btn down" data-dir="down" aria-label="重力向下">↓<small>下</small></button>
+          </div>
+          <div class="utility-row">
+            <button type="button" class="utility-btn" id="reset-btn">R 重置</button>
+            <button type="button" class="utility-btn" id="pause-btn">P 暂停</button>
+            <button type="button" class="utility-btn" id="mute-btn" aria-pressed="false">M 音效：开</button>
+          </div>
+        </section>
+
+        <section class="panel-block hint-block">
+          <div class="panel-heading">
+            <h2>当前提示</h2>
+            <span id="hint-level" class="micro">01</span>
+          </div>
+          <p id="hint-text" class="hint-text">载入中……</p>
+        </section>
+
+        <section class="panel-block rules-block">
+          <div class="panel-heading"><h2>炉规</h2></div>
+          <ul class="rules">
+            <li><span class="rule-dot mint"></span>四向重力随时可翻，同一方向不消耗翻转数。</li>
+            <li><span class="rule-dot gold"></span>收齐三枚晶体，核心进入冷却井即过关。</li>
+            <li><span class="rule-dot coral"></span>坩埚块压到配重板后锁存，闸门保持开启。</li>
+            <li><span class="rule-dot red"></span>核心接触熔渣或越界，本关立即重来。</li>
+          </ul>
+        </section>
+
+        <section class="panel-block meta-block">
+          <span>PHASER 3.90 · MATTER 0.20</span>
+          <span>原创视觉 / 合成音效</span>
+          <span>无外链素材</span>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <span>重力铸坊 · 物理铸造计划</span>
+      <span>参考成品 v1.0.0 · 6 个关卡 · 120 Hz 确定性重放</span>
+    </footer>
+  </div>
+
+  <script src="./vendor/phaser.min.js"></script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

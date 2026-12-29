@@ -1,0 +1,317 @@
+{
+  "generatedAt": "2026-12-29T12:46:40.971Z",
+  "engine": {
+    "matter": "0.20.0",
+    "expected": "0.20.0",
+    "stepMs": 8.333333333333334
+  },
+  "levels": [
+    {
+      "id": "salvage",
+      "number": 1,
+      "name": "第一炉",
+      "parShifts": 1,
+      "parTimeMs": 9000,
+      "solids": 0,
+      "crates": 0,
+      "plates": 0,
+      "gates": 0,
+      "hazards": 0,
+      "shards": 3
+    },
+    {
+      "id": "switchback",
+      "number": 2,
+      "name": "折返道",
+      "parShifts": 4,
+      "parTimeMs": 14000,
+      "solids": 2,
+      "crates": 0,
+      "plates": 0,
+      "gates": 0,
+      "hazards": 0,
+      "shards": 3
+    },
+    {
+      "id": "counterweight",
+      "number": 3,
+      "name": "配重门",
+      "parShifts": 3,
+      "parTimeMs": 20000,
+      "solids": 1,
+      "crates": 1,
+      "plates": 1,
+      "gates": 1,
+      "hazards": 0,
+      "shards": 3
+    },
+    {
+      "id": "slag",
+      "number": 4,
+      "name": "熔渣沟",
+      "parShifts": 4,
+      "parTimeMs": 18000,
+      "solids": 2,
+      "crates": 0,
+      "plates": 0,
+      "gates": 0,
+      "hazards": 1,
+      "shards": 3
+    },
+    {
+      "id": "see-saw",
+      "number": 5,
+      "name": "双轨秤",
+      "parShifts": 4,
+      "parTimeMs": 22000,
+      "solids": 1,
+      "crates": 1,
+      "plates": 1,
+      "gates": 1,
+      "hazards": 0,
+      "shards": 3
+    },
+    {
+      "id": "foundry",
+      "number": 6,
+      "name": "总成",
+      "parShifts": 5,
+      "parTimeMs": 26000,
+      "solids": 4,
+      "crates": 0,
+      "plates": 0,
+      "gates": 0,
+      "hazards": 0,
+      "shards": 3
+    }
+  ],
+  "solutions": [
+    {
+      "id": "salvage",
+      "number": 1,
+      "name": "第一炉",
+      "state": "won",
+      "timeMs": 2958.33,
+      "shifts": 1,
+      "parShifts": 1,
+      "parTimeMs": 9000,
+      "timeParOk": true,
+      "threeStar": true,
+      "shards": 3,
+      "gateStates": [],
+      "plateStates": []
+    },
+    {
+      "id": "switchback",
+      "number": 2,
+      "name": "折返道",
+      "state": "won",
+      "timeMs": 8883.33,
+      "shifts": 4,
+      "parShifts": 4,
+      "parTimeMs": 14000,
+      "timeParOk": true,
+      "threeStar": true,
+      "shards": 3,
+      "gateStates": [],
+      "plateStates": []
+    },
+    {
+      "id": "counterweight",
+      "number": 3,
+      "name": "配重门",
+      "state": "won",
+      "timeMs": 5450,
+      "shifts": 3,
+      "parShifts": 3,
+      "parTimeMs": 20000,
+      "timeParOk": true,
+      "threeStar": true,
+      "shards": 3,
+      "gateStates": [
+        {
+          "id": "ga",
+          "active": true
+        }
+      ],
+      "plateStates": [
+        {
+          "latched": true
+        }
+      ]
+    },
+    {
+      "id": "slag",
+      "number": 4,
+      "name": "熔渣沟",
+      "state": "won",
+      "timeMs": 5975,
+      "shifts": 4,
+      "parShifts": 4,
+      "parTimeMs": 18000,
+      "timeParOk": true,
+      "threeStar": true,
+      "shards": 3,
+      "gateStates": [],
+      "plateStates": []
+    },
+    {
+      "id": "see-saw",
+      "number": 5,
+      "name": "双轨秤",
+      "state": "won",
+      "timeMs": 6925,
+      "shifts": 4,
+      "parShifts": 4,
+      "parTimeMs": 22000,
+      "timeParOk": true,
+      "threeStar": true,
+      "shards": 3,
+      "gateStates": [
+        {
+          "id": "ga",
+          "active": true
+        }
+      ],
+      "plateStates": [
+        {
+          "latched": true
+        }
+      ]
+    },
+    {
+      "id": "foundry",
+      "number": 6,
+      "name": "总成",
+      "state": "won",
+      "timeMs": 9225,
+      "shifts": 5,
+      "parShifts": 5,
+      "parTimeMs": 26000,
+      "timeParOk": true,
+      "threeStar": true,
+      "shards": 3,
+      "gateStates": [],
+      "plateStates": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "Matter.js test build is 0.20.0 (matching Phaser 3.90.0)",
+      "pass": true,
+      "detail": "0.20.0"
+    },
+    {
+      "name": "six levels are present with unique ids",
+      "pass": true,
+      "detail": "salvage, switchback, counterweight, slag, see-saw, foundry"
+    },
+    {
+      "name": "level geometry has no validation issues",
+      "pass": true,
+      "detail": "0 issues"
+    },
+    {
+      "name": "input/levels.json is in sync with the reference data",
+      "pass": true,
+      "detail": "6 levels match"
+    },
+    {
+      "name": "every level has exactly three present crystals",
+      "pass": true,
+      "detail": "6 x 3"
+    },
+    {
+      "name": "every level has a reference route",
+      "pass": true,
+      "detail": "6 routes"
+    },
+    {
+      "name": "fixed step is 120 Hz",
+      "pass": true,
+      "detail": "8.333333 ms"
+    },
+    {
+      "name": "invalid gravity direction is rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "repeating the current gravity does not count as a flip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the core falls under its initial gravity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the target does not accept a core with missing crystals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "a crystal in the route is collected and required",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "a crate latches the plate and opens the gate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "slag ends the run and reports the reason",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "a failed simulation stops advancing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference route wins 01 第一炉",
+      "pass": true,
+      "detail": "2.96s, 1 flips, 3/3 crystals"
+    },
+    {
+      "name": "reference route wins 02 折返道",
+      "pass": true,
+      "detail": "8.88s, 4 flips, 3/3 crystals"
+    },
+    {
+      "name": "reference route wins 03 配重门",
+      "pass": true,
+      "detail": "5.45s, 3 flips, 3/3 crystals"
+    },
+    {
+      "name": "reference route wins 04 熔渣沟",
+      "pass": true,
+      "detail": "5.97s, 4 flips, 3/3 crystals"
+    },
+    {
+      "name": "reference route wins 05 双轨秤",
+      "pass": true,
+      "detail": "6.92s, 4 flips, 3/3 crystals"
+    },
+    {
+      "name": "reference route wins 06 总成",
+      "pass": true,
+      "detail": "9.22s, 5 flips, 3/3 crystals"
+    },
+    {
+      "name": "every reference route is deterministic across two fresh runs",
+      "pass": true,
+      "detail": "6 / 6 identical"
+    },
+    {
+      "name": "a fresh simulation starts at time zero with zero flips",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 23,
+  "total": 23
+}

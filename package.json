@@ -1,0 +1,17 @@
+{
+  "name": "gravity-foundry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gravity Foundry: a six-level Phaser physics puzzle with deterministic Matter simulation.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node tests/levels.test.mjs",
+    "test:browser": "node tests/browser-check.mjs",
+    "test:all": "node tests/levels.test.mjs && node tests/browser-check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

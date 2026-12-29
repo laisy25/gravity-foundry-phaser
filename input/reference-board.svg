@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">重力铸坊视觉与界面参考板</title>
+  <desc id="desc">深色工业蓝图风格的 960×600 游戏布局，包含四向重力、金属核心、三枚晶体、坩埚块、配重板、闸门和冷却井的视觉规范。</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2d6662" stroke-opacity=".22"/>
+    </pattern>
+    <pattern id="fineGrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0H0V8" fill="none" stroke="#2d6662" stroke-opacity=".1"/>
+    </pattern>
+    <radialGradient id="glow" cx="46%" cy="40%" r="55%">
+      <stop offset="0" stop-color="#15524c" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#061014" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <style>
+      .sans { font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; }
+      .mono { font-family: "Cascadia Mono", "SFMono-Regular", Consolas, monospace; }
+      .eyebrow { fill:#5fe3c6; font-size:13px; letter-spacing:3px; }
+      .h1 { fill:#e8f4ef; font-size:40px; font-weight:700; }
+      .h1en { fill:#8fa9a4; font-size:15px; letter-spacing:5px; }
+      .muted { fill:#8fa9a4; font-size:13px; }
+      .small { fill:#8fa9a4; font-size:11px; }
+      .label { fill:#bfd8d1; font-size:13px; }
+      .value { fill:#e8f4ef; font-size:17px; }
+      .mint { fill:#5fe3c6; }
+      .gold { fill:#f4c35c; }
+      .coral { fill:#ff8b63; }
+      .red { fill:#ff596d; }
+      .panel { fill:#0a171b; stroke:#1f494a; }
+      .card { fill:#071417; stroke:#1e4648; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="800" fill="#071013"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <ellipse cx="380" cy="360" rx="620" ry="400" fill="url(#glow)"/>
+
+  <text x="64" y="48" class="sans eyebrow">GRAVITY FOUNDRY · INPUT ASSET</text>
+  <text x="64" y="100" class="sans h1">视觉与界面参考板</text>
+  <text x="548" y="98" class="mono h1en">VISUAL SYSTEM / 960 × 600</text>
+  <text x="1136" y="50" text-anchor="end" class="mono small">v1.0 · original synthetic asset</text>
+  <path d="M64 122H1136" stroke="#1f4f4b" stroke-width="1"/>
+
+  <!-- Main composition card (schematic of the game canvas). -->
+  <g>
+    <rect x="64" y="150" width="700" height="460" rx="3" class="card"/>
+    <text x="82" y="177" class="mono small">COMPOSITION / HUD + PLAYFIELD</text>
+
+    <g transform="translate(78 190) scale(0.67)">
+      <rect width="960" height="600" fill="#071013"/>
+      <rect width="960" height="600" fill="url(#grid)"/>
+      <rect width="960" height="56" fill="#0a171b"/>
+      <path d="M0 56H960" stroke="#22605b"/>
+
+      <text x="28" y="37" fill="#e8f4ef" font-size="28" font-weight="700" class="sans">03 / 配重门</text>
+      <text x="28" y="51" fill="#8fa9a4" font-size="12" class="sans">把坩埚块压到配重板上，打开闸门</text>
+      <text x="366" y="22" fill="#638b85" font-size="12" class="mono">晶体</text>
+      <text x="366" y="45" fill="#e8f4ef" font-size="25" class="mono">2 / 3</text>
+      <text x="480" y="22" fill="#638b85" font-size="12" class="mono">翻转</text>
+      <text x="480" y="45" fill="#e8f4ef" font-size="25" class="mono">02</text>
+      <text x="570" y="22" fill="#638b85" font-size="12" class="mono">用时</text>
+      <text x="570" y="45" fill="#e8f4ef" font-size="25" class="mono">4.2s</text>
+      <text x="766" y="22" fill="#638b85" font-size="12" class="mono">重力</text>
+      <text x="808" y="37" fill="#f4c35c" font-size="17" class="sans">→ 右</text>
+      <circle cx="896" cy="29" r="20" fill="#0a1a1e" stroke="#f4c35c" stroke-width="2"/>
+      <path d="M888 29H904M897 21L905 29L897 37" fill="none" stroke="#f4c35c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="0" y="56" width="960" height="32" fill="#10242a"/>
+      <rect x="0" y="568" width="960" height="32" fill="#10242a"/>
+      <rect x="0" y="56" width="32" height="544" fill="#10242a"/>
+      <rect x="928" y="56" width="32" height="544" fill="#10242a"/>
+      <rect x="32" y="88" width="896" height="480" fill="#0b1c20" fill-opacity=".68" stroke="#1e4648"/>
+      <rect x="28" y="92" width="904" height="472" fill="url(#fineGrid)" fill-opacity=".6"/>
+
+      <!-- Level 3 schematic: shelf, crate, plate, gate, target, shards. -->
+      <rect x="520" y="291" width="260" height="18" fill="#12282e" stroke="#2a5c5b" stroke-width="2"/>
+      <rect x="600" y="262" width="52" height="52" rx="6" fill="#1b2d33" stroke="#ff8b63" stroke-width="2" transform="rotate(-7 626 288)"/>
+      <rect x="710" y="527" width="140" height="18" fill="#2a3131" stroke="#7b8f8d" stroke-width="2"/>
+      <text x="718" y="541" fill="#8fa9a4" font-size="12" class="mono">PLATE</text>
+      <rect x="309" y="336" width="22" height="232" fill="#381c17" stroke="#ff8b63" stroke-width="2"/>
+      <rect x="241" y="524" width="36" height="36" fill="none" stroke="#5fe3c6" stroke-width="3"/>
+      <circle cx="259" cy="542" r="22" fill="none" stroke="#5fe3c6" stroke-width="2"/>
+      <circle cx="259" cy="542" r="14" fill="#5fe3c6" fill-opacity=".12"/>
+      <circle cx="259" cy="542" r="13" fill="#9ff1df" stroke="#073236" stroke-width="3"/>
+      <circle cx="255" cy="538" r="4" fill="#fff" fill-opacity=".7"/>
+
+      <g fill="#f4c35c" stroke="#ffe2a4" stroke-width="1.5">
+        <path d="M200 554 208 564 200 574 192 564Z"/>
+        <path d="M520 554 528 564 520 574 512 564Z"/>
+        <path d="M760 554 768 564 760 574 752 564Z"/>
+      </g>
+
+      <circle cx="860" cy="536" r="25" fill="#08181b" stroke="#f4c35c" stroke-width="2"/>
+      <circle cx="860" cy="536" r="16" fill="none" stroke="#f4c35c" stroke-width="1.5" stroke-dasharray="3 5"/>
+      <circle cx="860" cy="536" r="5" fill="#f4c35c"/>
+
+      <rect x="32" y="568" width="896" height="32" fill="#10242a"/>
+      <rect x="0" y="56" width="32" height="544" fill="#10242a"/>
+      <rect x="928" y="56" width="32" height="544" fill="#10242a"/>
+    </g>
+
+    <path d="M64 625H764" stroke="#1a3b3c"/>
+    <text x="82" y="650" class="mono small">FIG. 01 — 960×600 canvas / HUD 56 px / playfield 32..928 × 88..568 / operations are readable at fit scale</text>
+    <text x="82" y="672" class="sans label">四向重力是唯一操作；核心、晶体、坩埚块、配重板、闸门、熔渣与冷却井构成全部状态。</text>
+  </g>
+
+  <!-- Right column: palette, legend, visual rules. -->
+  <g>
+    <rect x="788" y="150" width="348" height="132" rx="3" class="panel"/>
+    <text x="806" y="177" class="mono small">01 / PALETTE</text>
+    <g transform="translate(806 190)">
+      <rect width="42" height="24" fill="#071013" stroke="#2b5553"/>
+      <text x="52" y="17" class="mono small">#071013  INK</text>
+      <rect y="34" width="42" height="24" fill="#0a171b" stroke="#2b5553"/>
+      <text x="52" y="51" class="mono small">#0A171B  PANEL</text>
+      <rect y="68" width="42" height="24" fill="#5fe3c6"/>
+      <text x="52" y="85" class="mono small">#5FE3C6  MINT / 重力</text>
+    </g>
+    <g transform="translate(1040 190)">
+      <rect width="42" height="24" fill="#f4c35c"/>
+      <text x="52" y="17" class="mono small">#F4C35C  GOLD</text>
+      <rect y="34" width="42" height="24" fill="#ff8b63"/>
+      <text x="52" y="51" class="mono small">#FF8B63  CORAL</text>
+      <rect y="68" width="42" height="24" fill="#ff596d"/>
+      <text x="52" y="85" class="mono small">#FF596D  ALERT</text>
+    </g>
+
+    <rect x="788" y="296" width="348" height="240" rx="3" class="panel"/>
+    <text x="806" y="323" class="mono small">02 / ENTITY GRAMMAR</text>
+    <g transform="translate(808 338)">
+      <circle cx="16" cy="12" r="12" fill="#9ff1df" stroke="#073236" stroke-width="2"/>
+      <circle cx="12" cy="8" r="3.5" fill="#fff" fill-opacity=".7"/>
+      <text x="44" y="17" class="sans label">核心：金属圆球 + 高光 + 旋转标记</text>
+
+      <path d="M16 62 27 76 16 90 5 76Z" fill="#f4c35c" stroke="#ffe2a4" stroke-width="2"/>
+      <text x="44" y="82" class="sans label">晶体：菱形，必须收齐 3 枚</text>
+
+      <rect x="3" y="112" width="30" height="30" rx="4" fill="#1b2d33" stroke="#ff8b63" stroke-width="2"/>
+      <text x="44" y="132" class="sans label">坩埚块：转动方块，可移动</text>
+
+      <circle cx="16" cy="168" r="15" fill="none" stroke="#5fe3c6" stroke-width="2"/>
+      <circle cx="16" cy="168" r="7" fill="none" stroke="#5fe3c6" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <text x="44" y="173" class="sans label">冷却井：收齐晶体后解锁</text>
+    </g>
+
+    <rect x="788" y="548" width="348" height="88" rx="3" class="panel"/>
+    <text x="806" y="575" class="mono small">03 / DO NOT / MUST</text>
+    <text x="806" y="597" class="sans small">DO  / 固定 HUD 层级、字体只用系统字体、危险状态用文字+图形。</text>
+    <text x="806" y="618" class="sans small">DON'T / 不打包第三方图片/字体/音频，不用纯色红绿传达状态。</text>
+  </g>
+
+  <path d="M64 686H1136" stroke="#1f4f4b"/>
+  <text x="64" y="724" class="mono small">RUNTIME / Phaser 3.90.0 + Matter 0.20.0 · 120 Hz fixed step · offline, no fetch · system font stack only</text>
+  <text x="64" y="750" class="mono small">DELIVERY / 6 levels · 3 crystals each · 1 goal · 1 latch plate per gate · 0 external media</text>
+  <text x="1136" y="750" text-anchor="end" class="mono small">CC0-1.0 / original</text>
+</svg>

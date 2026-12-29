@@ -1,0 +1,292 @@
+{
+  "generatedAt": "2026-12-29T12:46:59.055Z",
+  "startedAt": "2026-12-29T12:46:53.492Z",
+  "browser": {
+    "executable": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "viewport": "1360x1000"
+  },
+  "engine": {
+    "phaser": "3.90.0",
+    "matter": "0.20.0",
+    "stepMs": 8.333333333333334
+  },
+  "appUrl": "http://127.0.0.1:61406/",
+  "canvas": {
+    "width": 960,
+    "height": 600,
+    "cssWidth": 946,
+    "cssHeight": 591.25,
+    "levels": 6,
+    "validate": []
+  },
+  "solutionRuns": [
+    {
+      "index": 0,
+      "id": "salvage",
+      "name": "第一炉",
+      "state": "won",
+      "timeMs": 2958.33,
+      "shifts": 1,
+      "shardsCollected": 3,
+      "shardsTotal": 3,
+      "parShifts": 1,
+      "parTimeMs": 9000,
+      "best": {
+        "stars": 3,
+        "shifts": 1,
+        "timeMs": 2958
+      }
+    },
+    {
+      "index": 1,
+      "id": "switchback",
+      "name": "折返道",
+      "state": "won",
+      "timeMs": 8883.33,
+      "shifts": 4,
+      "shardsCollected": 3,
+      "shardsTotal": 3,
+      "parShifts": 4,
+      "parTimeMs": 14000,
+      "best": {
+        "stars": 3,
+        "shifts": 4,
+        "timeMs": 8883
+      }
+    },
+    {
+      "index": 2,
+      "id": "counterweight",
+      "name": "配重门",
+      "state": "won",
+      "timeMs": 5450,
+      "shifts": 3,
+      "shardsCollected": 3,
+      "shardsTotal": 3,
+      "parShifts": 3,
+      "parTimeMs": 20000,
+      "best": {
+        "stars": 3,
+        "shifts": 3,
+        "timeMs": 5450
+      }
+    },
+    {
+      "index": 3,
+      "id": "slag",
+      "name": "熔渣沟",
+      "state": "won",
+      "timeMs": 5975,
+      "shifts": 4,
+      "shardsCollected": 3,
+      "shardsTotal": 3,
+      "parShifts": 4,
+      "parTimeMs": 18000,
+      "best": {
+        "stars": 3,
+        "shifts": 4,
+        "timeMs": 5975
+      }
+    },
+    {
+      "index": 4,
+      "id": "see-saw",
+      "name": "双轨秤",
+      "state": "won",
+      "timeMs": 6925,
+      "shifts": 4,
+      "shardsCollected": 3,
+      "shardsTotal": 3,
+      "parShifts": 4,
+      "parTimeMs": 22000,
+      "best": {
+        "stars": 3,
+        "shifts": 4,
+        "timeMs": 6925
+      }
+    },
+    {
+      "index": 5,
+      "id": "foundry",
+      "name": "总成",
+      "state": "won",
+      "timeMs": 9225,
+      "shifts": 5,
+      "shardsCollected": 3,
+      "shardsTotal": 3,
+      "parShifts": 5,
+      "parTimeMs": 26000,
+      "best": {
+        "stars": 3,
+        "shifts": 5,
+        "timeMs": 9225
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "Phaser global is 3.90.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phaser Matter version is 0.20.0",
+      "pass": true,
+      "detail": "0.20.0"
+    },
+    {
+      "name": "title names Gravity Foundry",
+      "pass": true,
+      "detail": "重力铸坊 · GRAVITY FOUNDRY"
+    },
+    {
+      "name": "six DOM level buttons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "six level definitions and no data issues",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "canvas internal size is 960x600",
+      "pass": true,
+      "detail": "{\"width\":960,\"height\":600,\"cssWidth\":946,\"cssHeight\":591.25,\"levels\":6,\"validate\":[]}"
+    },
+    {
+      "name": "canvas CSS aspect matches 16:10",
+      "pass": true,
+      "detail": "946.0x591.3"
+    },
+    {
+      "name": "fixed-step clock advances",
+      "pass": true,
+      "detail": "591.7 -> 1025.0"
+    },
+    {
+      "name": "gravity moves the core",
+      "pass": true,
+      "detail": "327.0 -> 542.0"
+    },
+    {
+      "name": "keyboard changes gravity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R resets gravity, shift count and clock",
+      "pass": true,
+      "detail": "{\"gravity\":\"down\",\"time\":75,\"shifts\":0} (the key helper waits ~80 ms)"
+    },
+    {
+      "name": "control pad changes gravity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reset button works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pause button toggles pause",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mute button toggles sound",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "level selector opens level 3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "solution 01 第一炉 wins at 2.96s",
+      "pass": true,
+      "detail": "shifts 1/1, shards 3/3, best 3"
+    },
+    {
+      "name": "solution 02 折返道 wins at 8.88s",
+      "pass": true,
+      "detail": "shifts 4/4, shards 3/3, best 3"
+    },
+    {
+      "name": "solution 03 配重门 wins at 5.45s",
+      "pass": true,
+      "detail": "shifts 3/3, shards 3/3, best 3"
+    },
+    {
+      "name": "solution 04 熔渣沟 wins at 5.97s",
+      "pass": true,
+      "detail": "shifts 4/4, shards 3/3, best 3"
+    },
+    {
+      "name": "solution 05 双轨秤 wins at 6.92s",
+      "pass": true,
+      "detail": "shifts 4/4, shards 3/3, best 3"
+    },
+    {
+      "name": "solution 06 总成 wins at 9.22s",
+      "pass": true,
+      "detail": "shifts 5/5, shards 3/3, best 3"
+    },
+    {
+      "name": "all six levels recorded as complete",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "name": "last win overlay is the finale",
+      "pass": true,
+      "detail": "六座炉全部点亮"
+    },
+    {
+      "name": "progress text shows 6 / 6",
+      "pass": true,
+      "detail": "6 / 6 浇铸完成"
+    },
+    {
+      "name": "browser API reproduces all six reference routes",
+      "pass": true,
+      "detail": "[{\"id\":\"salvage\",\"state\":\"won\",\"timeMs\":2958.3333333333426,\"shifts\":1},{\"id\":\"switchback\",\"state\":\"won\",\"timeMs\":8883.333333333265,\"shifts\":4},{\"id\":\"counterweight\",\"state\":\"won\",\"timeMs\":5449.999999999981,\"shifts\":3},{\"id\":\"slag\",\"state\":\"won\",\"timeMs\":5974.999999999962,\"shifts\":4},{\"id\":\"see-saw\",\"state\":\"won\",\"timeMs\":6924.999999999927,\"shifts\":4},{\"id\":\"foundry\",\"state\":\"won\",\"timeMs\":9224.999999999956,\"shifts\":5}]"
+    },
+    {
+      "name": "all loaded resources are same-origin",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "1024x768: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1024,\"scrollWidth\":1024,\"bodyScrollWidth\":1024,\"canvasWidth\":958,\"canvasHeight\":598.75,\"panelWidth\":984}"
+    },
+    {
+      "name": "390x844: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":390,\"scrollWidth\":390,\"bodyScrollWidth\":390,\"canvasWidth\":352,\"canvasHeight\":220,\"panelWidth\":368}"
+    },
+    {
+      "name": "1360x1000: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1360,\"scrollWidth\":1360,\"bodyScrollWidth\":1360,\"canvasWidth\":946,\"canvasHeight\":591.25,\"panelWidth\":330}"
+    },
+    {
+      "name": "no browser console/runtime errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no out-of-range level states",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 32,
+  "total": 32,
+  "consoleErrors": []
+}
