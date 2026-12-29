@@ -3,7 +3,7 @@
 This rubric is part of the task package. Every row is a **yes/no** condition with a reproducible evidence path. The reference package is not automatically marked as passing here; a reviewer fills the final column from a clean run.
 
 - **P0** = blocking. Every P0 row must be `Y`.
-- **Pass line** = all P0 rows `Y` **and** at least 31 of 34 rows total `Y` (≥ 90%).
+- **Pass line** = all 21 P0 rows `Y` **and** at least 32 of 35 rows total `Y` (≥ 90%).
 - `Y` needs the named evidence and expected result. “看起来可以” is not evidence.
 - Use the browser in a clean profile or clear `gravity-foundry-best-v1` in localStorage before checking first-run behaviour.
 
